@@ -1,0 +1,305 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: darkpattern_system_qps-ploc
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: qps-ploc
+  m_SharedData: {fileID: 11400000, guid: d00aec50415e744c49ede04cfd5326a2, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 271572992
+    m_Localized: '[!! Your Cart !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407621
+  - m_Id: 271572993
+    m_Localized: '[!! Participant !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407622
+  - m_Id: 271572994
+    m_Localized: '[!! Participant pending !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407623
+  - m_Id: 271572995
+    m_Localized: '[!! Cart is empty. !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407624
+  - m_Id: 271572996
+    m_Localized: '[!! The operator can add items from the Cart tool. !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407625
+  - m_Id: 271572997
+    m_Localized: '[!! Total !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407626
+  - m_Id: 271572998
+    m_Localized: '[!! Qty !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407627
+  - m_Id: 271572999
+    m_Localized: '[!! @ !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407628
+  - m_Id: 271573000
+    m_Localized: '[!! Visibility controlled from the Cart window. !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407629
+  - m_Id: 271573001
+    m_Localized: "[!! X key for shopping \u201CList\u201D !!]"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407630
+  - m_Id: 271573002
+    m_Localized: "[!! Y key for shopping \u201CCart\u201D !!]"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407631
+  - m_Id: 271573003
+    m_Localized: '[!! Shopping List !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407632
+  - m_Id: 271573004
+    m_Localized: '[!! No items configured. !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407633
+  - m_Id: 271573007
+    m_Localized: '[!! Cheese !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530401
+  - m_Id: 271573008
+    m_Localized: '[!! Apple !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530402
+  - m_Id: 271573009
+    m_Localized: '[!! Beer !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530403
+  - m_Id: 271573010
+    m_Localized: '[!! Detergent !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530404
+  - m_Id: 271573021
+    m_Localized: '[!! Glass Cleaner !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530415
+  - m_Id: 271573011
+    m_Localized: '[!! Breakfast (Cereal/Bread) !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530405
+  - m_Id: 271573012
+    m_Localized: '[!! Chips !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530406
+  - m_Id: 271573013
+    m_Localized: '[!! Wine !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530407
+  - m_Id: 271573014
+    m_Localized: '[!! Chicken !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530408
+  - m_Id: 271573015
+    m_Localized: '[!! Honey !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530409
+  - m_Id: 271573016
+    m_Localized: '[!! Shampoo !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530410
+  - m_Id: 271573017
+    m_Localized: '[!! Decoration (vase/painting/toy) !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530411
+  - m_Id: 271573018
+    m_Localized: '[!! Juice !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530412
+  - m_Id: 271573019
+    m_Localized: '[!! Ice Cream !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530413
+  - m_Id: 271573022
+    m_Localized: '[!! Butter !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530416
+  - m_Id: 271573020
+    m_Localized: '[!! Ham !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530414
+  - m_Id: 271573005
+    m_Localized: '[!! Item !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407634
+  - m_Id: 271573006
+    m_Localized: '[!! Unnamed Item !!]'
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407635
+  references:
+    version: 2
+    RefIds:
+    - rid: 4363624396320407621
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Runtime cart panel title.
+    - rid: 4363624396320407622
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Prefix before the participant identifier in the cart panel.
+    - rid: 4363624396320407623
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Shown when no participant ID has been entered.
+    - rid: 4363624396320407624
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Primary empty-cart message.
+    - rid: 4363624396320407625
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Secondary empty-cart help text.
+    - rid: 4363624396320407626
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Prefix before cart total.
+    - rid: 4363624396320407627
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Short quantity label in cart item rows.
+    - rid: 4363624396320407628
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Unit price connector in cart item rows.
+    - rid: 4363624396320407629
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Shown when no cart panel toggle input is configured.
+    - rid: 4363624396320407630
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Participant-facing cart footer hint for the shopping list
+          controller key.
+    - rid: 4363624396320407631
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Participant-facing cart footer hint for the shopping cart
+          controller key.
+    - rid: 4363624396320407632
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Runtime shopping list panel title.
+    - rid: 4363624396320407633
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Shown when the active shopping list has no entries.
+    - rid: 4363624396320407634
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Fallback item name when no item label is available.
+    - rid: 4363624396320407635
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Fallback shopping-list entry label when no target item or
+          label exists.
+    - rid: 6403029150994530401
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Scene-authored shopping list entry from Main.unity.
+    - rid: 6403029150994530402
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Scene-authored shopping list entry from Main.unity.
+    - rid: 6403029150994530403
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Scene-authored shopping list entry from Main.unity.
+    - rid: 6403029150994530404
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Scene-authored shopping list entry from Main.unity.
+    - rid: 6403029150994530405
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Scene-authored shopping list category from Main.unity.
+    - rid: 6403029150994530406
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Scene-authored shopping list entry from Main.unity.
+    - rid: 6403029150994530407
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Scene-authored shopping list entry from Main.unity.
+    - rid: 6403029150994530408
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Scene-authored shopping list entry from Main.unity.
+    - rid: 6403029150994530409
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Scene-authored shopping list entry from Main.unity.
+    - rid: 6403029150994530410
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Scene-authored shopping list entry from Main.unity.
+    - rid: 6403029150994530411
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Scene-authored shopping list category from Main.unity.
+    - rid: 6403029150994530412
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Scene-authored shopping list entry from Main.unity.
+    - rid: 6403029150994530413
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Scene-authored shopping list entry from Main.unity.
+    - rid: 6403029150994530414
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Scene-authored shopping list entry from Main.unity.
+    - rid: 6403029150994530415
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Scene-authored shopping list entry from Main.unity.
+    - rid: 6403029150994530416
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Scene-authored shopping list entry from Main.unity.

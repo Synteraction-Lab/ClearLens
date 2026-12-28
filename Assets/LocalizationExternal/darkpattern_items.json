@@ -1,0 +1,572 @@
+{
+  "table": "darkpattern_items",
+  "sourceLocale": "en",
+  "locales": [
+    "en",
+    "zh-Hans",
+    "qps-ploc"
+  ],
+  "entries": [
+    {
+      "key": "item.apple_001.name",
+      "context": "Product name shown on price tags, cart, and shopping list.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Apple",
+        "zh-Hans": "苹果",
+        "qps-ploc": "[!! Apple !!]"
+      }
+    },
+    {
+      "key": "item.beer.name",
+      "context": "Fallback product name for Beer items. Do not include #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Beer",
+        "zh-Hans": "啤酒",
+        "qps-ploc": "[!! Beer !!]"
+      }
+    },
+    {
+      "key": "item.beer_001.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Beer",
+        "zh-Hans": "啤酒",
+        "qps-ploc": "[!! Beer !!]"
+      }
+    },
+    {
+      "key": "item.beer_002.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Beer",
+        "zh-Hans": "啤酒",
+        "qps-ploc": "[!! Beer !!]"
+      }
+    },
+    {
+      "key": "item.bread.name",
+      "context": "Fallback product name for bread items. Do not include #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Bread",
+        "zh-Hans": "面包",
+        "qps-ploc": "[!! Bread !!]"
+      }
+    },
+    {
+      "key": "item.bread_2_001.name",
+      "context": "Localized product base name keyed by productId. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Bread",
+        "zh-Hans": "面包",
+        "qps-ploc": "[!! Bread !!]"
+      }
+    },
+    {
+      "key": "item.slicedbread_001.name",
+      "context": "Localized product base name keyed by productId. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Bread",
+        "zh-Hans": "面包",
+        "qps-ploc": "[!! Bread !!]"
+      }
+    },
+    {
+      "key": "item.cereal.name",
+      "context": "Fallback product name for cereal items. Do not include #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Cereal",
+        "zh-Hans": "谷物",
+        "qps-ploc": "[!! Cereal !!]"
+      }
+    },
+    {
+      "key": "item.cereals_001.name",
+      "context": "Localized product base name keyed by productId. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Cereal",
+        "zh-Hans": "谷物",
+        "qps-ploc": "[!! Cereal !!]"
+      }
+    },
+    {
+      "key": "item.cereals_0012.name",
+      "context": "Localized product base name keyed by productId. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Cereal",
+        "zh-Hans": "谷物",
+        "qps-ploc": "[!! Cereal !!]"
+      }
+    },
+    {
+      "key": "item.cheese_001.name",
+      "context": "Product name shown on price tags, cart, and shopping list.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Cheese",
+        "zh-Hans": "奶酪",
+        "qps-ploc": "[!! Cheese !!]"
+      }
+    },
+    {
+      "key": "item.chicken_001.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Chicken",
+        "zh-Hans": "鸡肉",
+        "qps-ploc": "[!! Chicken !!]"
+      }
+    },
+    {
+      "key": "item.chicken_002.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Chicken",
+        "zh-Hans": "鸡肉",
+        "qps-ploc": "[!! Chicken !!]"
+      }
+    },
+    {
+      "key": "item.chips.name",
+      "context": "Fallback product name for chips items.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Chips",
+        "zh-Hans": "薯片",
+        "qps-ploc": "[!! Chips !!]"
+      }
+    },
+    {
+      "key": "item.chips_001.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Chips",
+        "zh-Hans": "薯片",
+        "qps-ploc": "[!! Chips !!]"
+      }
+    },
+    {
+      "key": "item.chips_002.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Chips",
+        "zh-Hans": "薯片",
+        "qps-ploc": "[!! Chips !!]"
+      }
+    },
+    {
+      "key": "item.cleaner_001.name",
+      "context": "Localized product base name keyed by productId. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Glass Cleaner",
+        "zh-Hans": "玻璃清洁剂",
+        "qps-ploc": "[!! Glass Cleaner !!]"
+      }
+    },
+    {
+      "key": "item.cleaner_002.name",
+      "context": "Localized product base name keyed by productId. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Glass Cleaner",
+        "zh-Hans": "玻璃清洁剂",
+        "qps-ploc": "[!! Glass Cleaner !!]"
+      }
+    },
+    {
+      "key": "item.cream_001.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Butter",
+        "zh-Hans": "黄油",
+        "qps-ploc": "[!! Butter !!]"
+      }
+    },
+    {
+      "key": "item.cream_002.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Butter",
+        "zh-Hans": "黄油",
+        "qps-ploc": "[!! Butter !!]"
+      }
+    },
+    {
+      "key": "item.decoration_001.name",
+      "context": "Localized product base name keyed by productId. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Toy House",
+        "zh-Hans": "玩具屋",
+        "qps-ploc": "[!! Toy House !!]"
+      }
+    },
+    {
+      "key": "item.detergent.name",
+      "context": "Fallback product name for detergent items. Do not include #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Detergent",
+        "zh-Hans": "洗衣液",
+        "qps-ploc": "[!! Detergent !!]"
+      }
+    },
+    {
+      "key": "item.detergent_1_001.name",
+      "context": "Localized product base name keyed by productId. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Detergent",
+        "zh-Hans": "洗衣液",
+        "qps-ploc": "[!! Detergent !!]"
+      }
+    },
+    {
+      "key": "item.detergent_2_001.name",
+      "context": "Localized product base name keyed by productId. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Detergent",
+        "zh-Hans": "洗衣液",
+        "qps-ploc": "[!! Detergent !!]"
+      }
+    },
+    {
+      "key": "item.ham.name",
+      "context": "Fallback product name for ham items. Do not include #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Ham",
+        "zh-Hans": "火腿",
+        "qps-ploc": "[!! Ham !!]"
+      }
+    },
+    {
+      "key": "item.ham_001.name",
+      "context": "Localized product base name keyed by productId. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Ham",
+        "zh-Hans": "火腿",
+        "qps-ploc": "[!! Ham !!]"
+      }
+    },
+    {
+      "key": "item.ham_002.name",
+      "context": "Localized product base name keyed by productId. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Ham",
+        "zh-Hans": "火腿",
+        "qps-ploc": "[!! Ham !!]"
+      }
+    },
+    {
+      "key": "item.honey_001.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Honey",
+        "zh-Hans": "蜂蜜",
+        "qps-ploc": "[!! Honey !!]"
+      }
+    },
+    {
+      "key": "item.honey_002.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Honey",
+        "zh-Hans": "蜂蜜",
+        "qps-ploc": "[!! Honey !!]"
+      }
+    },
+    {
+      "key": "item.icecream_001.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "IceCream",
+        "zh-Hans": "冰淇淋",
+        "qps-ploc": "[!! IceCream !!]"
+      }
+    },
+    {
+      "key": "item.icecream_002.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "IceCream",
+        "zh-Hans": "冰淇淋",
+        "qps-ploc": "[!! IceCream !!]"
+      }
+    },
+    {
+      "key": "item.juice.name",
+      "context": "Fallback product name for juice items. Do not include #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Juice",
+        "zh-Hans": "果汁",
+        "qps-ploc": "[!! Juice !!]"
+      }
+    },
+    {
+      "key": "item.juice_1_001.name",
+      "context": "Localized product base name keyed by productId. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Juice",
+        "zh-Hans": "果汁",
+        "qps-ploc": "[!! Juice !!]"
+      }
+    },
+    {
+      "key": "item.juice_2_001.name",
+      "context": "Localized product base name keyed by productId. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Juice",
+        "zh-Hans": "果汁",
+        "qps-ploc": "[!! Juice !!]"
+      }
+    },
+    {
+      "key": "item.milk_001.name",
+      "context": "Product name shown on price tags, cart, and shopping list.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Milk",
+        "zh-Hans": "牛奶",
+        "qps-ploc": "[!! Milk !!]"
+      }
+    },
+    {
+      "key": "item.paintings_001.name",
+      "context": "Localized product base name keyed by productId. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Paintings",
+        "zh-Hans": "装饰画",
+        "qps-ploc": "[!! Paintings !!]"
+      }
+    },
+    {
+      "key": "item.shampoo_001.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Shampoo",
+        "zh-Hans": "洗发水",
+        "qps-ploc": "[!! Shampoo !!]"
+      }
+    },
+    {
+      "key": "item.shampoo_002.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Shampoo",
+        "zh-Hans": "洗发水",
+        "qps-ploc": "[!! Shampoo !!]"
+      }
+    },
+    {
+      "key": "item.toycar_001.name",
+      "context": "Localized product base name keyed by productId. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Toy Car",
+        "zh-Hans": "玩具车",
+        "qps-ploc": "[!! Toy Car !!]"
+      }
+    },
+    {
+      "key": "item.vase.name",
+      "context": "Fallback product name for vase items.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Vase",
+        "zh-Hans": "花瓶",
+        "qps-ploc": "[!! Vase !!]"
+      }
+    },
+    {
+      "key": "item.vase_001.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Vase",
+        "zh-Hans": "花瓶",
+        "qps-ploc": "[!! Vase !!]"
+      }
+    },
+    {
+      "key": "item.vase_002.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Vase",
+        "zh-Hans": "花瓶",
+        "qps-ploc": "[!! Vase !!]"
+      }
+    },
+    {
+      "key": "item.vase_003.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Vase",
+        "zh-Hans": "花瓶",
+        "qps-ploc": "[!! Vase !!]"
+      }
+    },
+    {
+      "key": "item.vase_004.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Vase",
+        "zh-Hans": "花瓶",
+        "qps-ploc": "[!! Vase !!]"
+      }
+    },
+    {
+      "key": "item.vase_005.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Vase",
+        "zh-Hans": "花瓶",
+        "qps-ploc": "[!! Vase !!]"
+      }
+    },
+    {
+      "key": "item.vase_006.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Vase",
+        "zh-Hans": "花瓶",
+        "qps-ploc": "[!! Vase !!]"
+      }
+    },
+    {
+      "key": "item.vase_007.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Vase",
+        "zh-Hans": "花瓶",
+        "qps-ploc": "[!! Vase !!]"
+      }
+    },
+    {
+      "key": "item.vase_008.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Vase",
+        "zh-Hans": "花瓶",
+        "qps-ploc": "[!! Vase !!]"
+      }
+    },
+    {
+      "key": "item.wine.name",
+      "context": "Fallback product name for wine items. Do not include #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Wine",
+        "zh-Hans": "葡萄酒",
+        "qps-ploc": "[!! Wine !!]"
+      }
+    },
+    {
+      "key": "item.wine_001.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Wine",
+        "zh-Hans": "葡萄酒",
+        "qps-ploc": "[!! Wine !!]"
+      }
+    },
+    {
+      "key": "item.wine_002.name",
+      "context": "Canonical product base name from Main.unity Item. Do not include generated #1/#2 suffix.",
+      "maxLength": 18,
+      "placeholders": [],
+      "values": {
+        "en": "Wine",
+        "zh-Hans": "葡萄酒",
+        "qps-ploc": "[!! Wine !!]"
+      }
+    }
+  ]
+}

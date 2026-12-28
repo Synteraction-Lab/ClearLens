@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-String-Tables-
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-String-Tables-
+  m_GUID: bf25bc2a3a3ab4da9bddee8b4cb3cd3a
+  m_SerializeEntries:
+  - m_GUID: 0d6703b22195e4e429bbb5169c03091f
+    m_Address: darkpattern_items_qps-ploc
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-qps-ploc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56ca976c0d38846c4a0e786f9388c1b4
+    m_Address: darkpattern_system_qps-ploc
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-qps-ploc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e8a0ce692c78b4759aacb4ec268c7429
+    m_Address: darkpattern_scenarios_qps-ploc
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-qps-ploc
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: b9745cebac24a4bd5872d60627cc02fc, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: bb4bf263d1be247ba82f0e71d13d5bd2, type: 2}
+    - {fileID: 11400000, guid: d6e28260e3bda4dba9738b0509d80cdf, type: 2}

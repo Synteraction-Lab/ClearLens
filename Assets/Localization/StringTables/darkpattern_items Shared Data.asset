@@ -1,0 +1,232 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: darkpattern_items Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: darkpattern_items
+  m_TableCollectionNameGuidString: 7c991676ff2704986b6698c2fef9e72b
+  m_Entries:
+  - m_Id: 472899584
+    m_Key: item.apple_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 481288192
+    m_Key: item.beer.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482496
+    m_Key: item.beer_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482497
+    m_Key: item.beer_002.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482498
+    m_Key: item.bread.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482499
+    m_Key: item.bread_2_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482500
+    m_Key: item.slicedbread_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482501
+    m_Key: item.cereal.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482502
+    m_Key: item.cereals_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482503
+    m_Key: item.cereals_0012.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482504
+    m_Key: item.cheese_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482505
+    m_Key: item.chicken_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482506
+    m_Key: item.chicken_002.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482507
+    m_Key: item.chips.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482508
+    m_Key: item.chips_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482509
+    m_Key: item.chips_002.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482543
+    m_Key: item.cleaner_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482544
+    m_Key: item.cleaner_002.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482541
+    m_Key: item.cream_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482542
+    m_Key: item.cream_002.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482510
+    m_Key: item.decoration_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482511
+    m_Key: item.detergent.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482512
+    m_Key: item.detergent_1_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482513
+    m_Key: item.detergent_2_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482514
+    m_Key: item.ham.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482515
+    m_Key: item.ham_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482516
+    m_Key: item.ham_002.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482517
+    m_Key: item.honey_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482518
+    m_Key: item.honey_002.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482519
+    m_Key: item.icecream_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482520
+    m_Key: item.icecream_002.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482521
+    m_Key: item.juice.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482522
+    m_Key: item.juice_1_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482523
+    m_Key: item.juice_2_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482524
+    m_Key: item.milk_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482525
+    m_Key: item.paintings_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482526
+    m_Key: item.shampoo_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482527
+    m_Key: item.shampoo_002.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482528
+    m_Key: item.toycar_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482529
+    m_Key: item.vase.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482530
+    m_Key: item.vase_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482531
+    m_Key: item.vase_002.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482532
+    m_Key: item.vase_003.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482533
+    m_Key: item.vase_004.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482534
+    m_Key: item.vase_005.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482535
+    m_Key: item.vase_006.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482536
+    m_Key: item.vase_007.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482537
+    m_Key: item.vase_008.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482538
+    m_Key: item.wine.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482539
+    m_Key: item.wine_001.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 485482540
+    m_Key: item.wine_002.name
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 4363624396320407556
+  references:
+    version: 2
+    RefIds:
+    - rid: 4363624396320407556
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1778635386966

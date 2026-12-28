@@ -1,0 +1,228 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: darkpattern_scenarios Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: darkpattern_scenarios
+  m_TableCollectionNameGuidString: c4ea2b5081f8a45b5a277f8bec5a3cde
+  m_Entries:
+  - m_Id: 288350208
+    m_Key: scenario.forced_action_coupon_scenario.footnote_text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 288350209
+    m_Key: scenario.forced_action_coupon_scenario.tooltip_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 288350210
+    m_Key: scenario.forced_action_coupon_scenario.tooltip_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 288350211
+    m_Key: scenario.forced_action_coupon_scenario.tooltip_body_with_product
+    m_Metadata:
+      m_Items: []
+  - m_Id: 288350212
+    m_Key: scenario.online_price_annotation_scenario.online_source_label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 288350213
+    m_Key: scenario.online_price_annotation_scenario.price_line_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544550
+    m_Key: scenario.online_price_annotation_scenario.same_price_line_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544551
+    m_Key: scenario.online_price_annotation_scenario.store_higher_line_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544552
+    m_Key: scenario.online_price_annotation_scenario.store_lower_line_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544512
+    m_Key: scenario.online_price_annotation_scenario.discount_line_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544513
+    m_Key: scenario.online_price_annotation_scenario.save_suffix
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544514
+    m_Key: scenario.discount_transparency_scenario.tooltip_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544515
+    m_Key: scenario.discount_transparency_scenario.tooltip_summary_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544516
+    m_Key: scenario.flash_sale_scenario.fallback_tooltip_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544517
+    m_Key: scenario.flash_sale_scenario.fallback_tooltip_description
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544518
+    m_Key: scenario.flash_sale_scenario.price_history_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544519
+    m_Key: scenario.flash_sale_scenario.price_history_template
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544520
+    m_Key: scenario.flash_sale_scenario.discount_text
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544521
+    m_Key: scenario.unit_price_normalization_scenario.tooltip_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544522
+    m_Key: scenario.unit_price_normalization_scenario.price_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544523
+    m_Key: scenario.nagging_intervention_scenario.rating_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544524
+    m_Key: scenario.nagging_intervention_scenario.rating_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544525
+    m_Key: scenario.nagging_intervention_scenario.calories_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544526
+    m_Key: scenario.nagging_intervention_scenario.calories_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544527
+    m_Key: scenario.misdirection_scenario.tooltip_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544528
+    m_Key: scenario.misdirection_scenario.tooltip_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544529
+    m_Key: scenario.multi_buy_truth_check_scenario.ad_tooltip_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544530
+    m_Key: scenario.multi_buy_truth_check_scenario.default_tooltip_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544531
+    m_Key: scenario.obstruction_bogo_disclosure_scenario.tooltip_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544532
+    m_Key: scenario.obstruction_bogo_disclosure_scenario.cost_line_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544533
+    m_Key: scenario.obstruction_bogo_disclosure_scenario.discount_line_format
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544534
+    m_Key: scenario.social_proof_correction_scenario.tooltip_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544535
+    m_Key: scenario.social_proof_correction_scenario.tooltip_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544536
+    m_Key: scenario.interaction_demo_scenario.intro_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544537
+    m_Key: scenario.interaction_demo_scenario.intro_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544538
+    m_Key: scenario.interaction_demo_scenario.hover_instruction_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544539
+    m_Key: scenario.interaction_demo_scenario.hover_instruction_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544540
+    m_Key: scenario.interaction_demo_scenario.hover_success_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544541
+    m_Key: scenario.interaction_demo_scenario.hover_success_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544542
+    m_Key: scenario.interaction_demo_scenario.select_instruction_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544543
+    m_Key: scenario.interaction_demo_scenario.select_instruction_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544544
+    m_Key: scenario.interaction_demo_scenario.select_success_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544545
+    m_Key: scenario.interaction_demo_scenario.select_success_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544546
+    m_Key: scenario.interaction_demo_scenario.summary_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544547
+    m_Key: scenario.interaction_demo_scenario.summary_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544548
+    m_Key: scenario.interaction_demo_scenario.apple_intervention_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 292544549
+    m_Key: scenario.interaction_demo_scenario.apple_intervention_body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8061541709504512
+    m_Key: scenario.maze_navigation_scenario.path_guide_popup_title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8061541717893120
+    m_Key: scenario.maze_navigation_scenario.path_guide_popup_content
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83002503052464128
+    m_Key: scenario.obstruction_bogo_disclosure_scenario.cost_line_format_for_three
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 4363624396320407557
+  references:
+    version: 2
+    RefIds:
+    - rid: 4363624396320407557
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1778635387083

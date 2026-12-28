@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "ClearLens"
+type: software
+license: MIT
+version: "1.0-study"
+repository-code: "https://github.com/Synteraction-Lab/ClearLens"
+authors:
+  - name: "Synteraction Lab"
+    website: "https://synteraction.org/"
+# TODO: replace with the full author list and DOI once published.
+preferred-citation:
+  type: conference-paper
+  title: "ClearLens: A Perceptual Counter-Architecture for Supporting Informed Decision-Making"
+  authors:
+    - name: "Synteraction Lab"
+  collection-title: "Proceedings of the CHI Conference on Human Factors in Computing Systems (CHI '27)"
+  year: 2027
+  # doi: "TODO"

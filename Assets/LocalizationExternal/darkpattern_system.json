@@ -1,0 +1,352 @@
+{
+  "table": "darkpattern_system",
+  "sourceLocale": "en",
+  "locales": [
+    "en",
+    "zh-Hans",
+    "qps-ploc"
+  ],
+  "entries": [
+    {
+      "key": "cart.title",
+      "context": "Runtime cart panel title.",
+      "maxLength": 24,
+      "placeholders": [],
+      "values": {
+        "en": "Your Cart",
+        "zh-Hans": "您的购物车",
+        "qps-ploc": "[!! Your Cart !!]"
+      }
+    },
+    {
+      "key": "cart.participant_prefix",
+      "context": "Prefix before the participant identifier in the cart panel.",
+      "maxLength": 20,
+      "placeholders": [],
+      "values": {
+        "en": "Participant",
+        "zh-Hans": "参与者",
+        "qps-ploc": "[!! Participant !!]"
+      }
+    },
+    {
+      "key": "cart.participant_pending",
+      "context": "Shown when no participant ID has been entered.",
+      "maxLength": 28,
+      "placeholders": [],
+      "values": {
+        "en": "Participant pending",
+        "zh-Hans": "参与者待设置",
+        "qps-ploc": "[!! Participant pending !!]"
+      }
+    },
+    {
+      "key": "cart.empty",
+      "context": "Primary empty-cart message.",
+      "maxLength": 28,
+      "placeholders": [],
+      "values": {
+        "en": "Cart is empty.",
+        "zh-Hans": "购物车为空。",
+        "qps-ploc": "[!! Cart is empty. !!]"
+      }
+    },
+    {
+      "key": "cart.empty_help",
+      "context": "Secondary empty-cart help text.",
+      "maxLength": 80,
+      "placeholders": [],
+      "values": {
+        "en": "The operator can add items from the Cart tool.",
+        "zh-Hans": "操作员可以从购物车工具添加商品。",
+        "qps-ploc": "[!! The operator can add items from the Cart tool. !!]"
+      }
+    },
+    {
+      "key": "cart.total_prefix",
+      "context": "Prefix before cart total.",
+      "maxLength": 16,
+      "placeholders": [],
+      "values": {
+        "en": "Total",
+        "zh-Hans": "合计",
+        "qps-ploc": "[!! Total !!]"
+      }
+    },
+    {
+      "key": "cart.quantity_short",
+      "context": "Short quantity label in cart item rows.",
+      "maxLength": 12,
+      "placeholders": [],
+      "values": {
+        "en": "Qty",
+        "zh-Hans": "数量",
+        "qps-ploc": "[!! Qty !!]"
+      }
+    },
+    {
+      "key": "cart.unit_at",
+      "context": "Unit price connector in cart item rows.",
+      "maxLength": 12,
+      "placeholders": [],
+      "values": {
+        "en": "@",
+        "zh-Hans": "单价",
+        "qps-ploc": "[!! @ !!]"
+      }
+    },
+    {
+      "key": "cart.visibility_controlled",
+      "context": "Shown when no cart panel toggle input is configured.",
+      "maxLength": 80,
+      "placeholders": [],
+      "values": {
+        "en": "Visibility controlled from the Cart window.",
+        "zh-Hans": "显示状态由购物车窗口控制。",
+        "qps-ploc": "[!! Visibility controlled from the Cart window. !!]"
+      }
+    },
+    {
+      "key": "cart.shopping_list_key_hint",
+      "context": "Participant-facing cart footer hint for the shopping list controller key.",
+      "maxLength": 40,
+      "placeholders": [],
+      "values": {
+        "en": "X key for shopping “List”",
+        "zh-Hans": "X 键用于购物“清单”",
+        "qps-ploc": "[!! X key for shopping “List” !!]"
+      }
+    },
+    {
+      "key": "cart.shopping_cart_key_hint",
+      "context": "Participant-facing cart footer hint for the shopping cart controller key.",
+      "maxLength": 40,
+      "placeholders": [],
+      "values": {
+        "en": "Y key for shopping “Cart”",
+        "zh-Hans": "Y 键用于购物“购物车”",
+        "qps-ploc": "[!! Y key for shopping “Cart” !!]"
+      }
+    },
+    {
+      "key": "shopping_list.title",
+      "context": "Runtime shopping list panel title.",
+      "maxLength": 28,
+      "placeholders": [],
+      "values": {
+        "en": "Shopping List",
+        "zh-Hans": "购物清单",
+        "qps-ploc": "[!! Shopping List !!]"
+      }
+    },
+    {
+      "key": "shopping_list.empty",
+      "context": "Shown when the active shopping list has no entries.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "No items configured.",
+        "zh-Hans": "未配置商品。",
+        "qps-ploc": "[!! No items configured. !!]"
+      }
+    },
+    {
+      "key": "shopping_list.entry.cheese",
+      "context": "Scene-authored shopping list entry from Main.unity.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Cheese",
+        "zh-Hans": "奶酪",
+        "qps-ploc": "[!! Cheese !!]"
+      }
+    },
+    {
+      "key": "shopping_list.entry.apple",
+      "context": "Scene-authored shopping list entry from Main.unity.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Apple",
+        "zh-Hans": "苹果",
+        "qps-ploc": "[!! Apple !!]"
+      }
+    },
+    {
+      "key": "shopping_list.entry.beer",
+      "context": "Scene-authored shopping list entry from Main.unity.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Beer",
+        "zh-Hans": "啤酒",
+        "qps-ploc": "[!! Beer !!]"
+      }
+    },
+    {
+      "key": "shopping_list.entry.detergent",
+      "context": "Scene-authored shopping list entry from Main.unity.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Detergent",
+        "zh-Hans": "洗衣液",
+        "qps-ploc": "[!! Detergent !!]"
+      }
+    },
+    {
+      "key": "shopping_list.entry.cleaner",
+      "context": "Scene-authored shopping list entry from Main.unity.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Glass Cleaner",
+        "zh-Hans": "玻璃清洁剂",
+        "qps-ploc": "[!! Glass Cleaner !!]"
+      }
+    },
+    {
+      "key": "shopping_list.entry.breakfast_cereal_bread",
+      "context": "Scene-authored shopping list category from Main.unity.",
+      "maxLength": 48,
+      "placeholders": [],
+      "values": {
+        "en": "Breakfast (Cereal/Bread)",
+        "zh-Hans": "早餐（谷物/面包）",
+        "qps-ploc": "[!! Breakfast (Cereal/Bread) !!]"
+      }
+    },
+    {
+      "key": "shopping_list.entry.chips",
+      "context": "Scene-authored shopping list entry from Main.unity.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Chips",
+        "zh-Hans": "薯片",
+        "qps-ploc": "[!! Chips !!]"
+      }
+    },
+    {
+      "key": "shopping_list.entry.wine",
+      "context": "Scene-authored shopping list entry from Main.unity.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Wine",
+        "zh-Hans": "葡萄酒",
+        "qps-ploc": "[!! Wine !!]"
+      }
+    },
+    {
+      "key": "shopping_list.entry.chicken",
+      "context": "Scene-authored shopping list entry from Main.unity.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Chicken",
+        "zh-Hans": "鸡肉",
+        "qps-ploc": "[!! Chicken !!]"
+      }
+    },
+    {
+      "key": "shopping_list.entry.honey",
+      "context": "Scene-authored shopping list entry from Main.unity.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Honey",
+        "zh-Hans": "蜂蜜",
+        "qps-ploc": "[!! Honey !!]"
+      }
+    },
+    {
+      "key": "shopping_list.entry.shampoo",
+      "context": "Scene-authored shopping list entry from Main.unity.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Shampoo",
+        "zh-Hans": "洗发水",
+        "qps-ploc": "[!! Shampoo !!]"
+      }
+    },
+    {
+      "key": "shopping_list.entry.decoration_vase_painting_toy",
+      "context": "Scene-authored shopping list category from Main.unity.",
+      "maxLength": 48,
+      "placeholders": [],
+      "values": {
+        "en": "Decoration (vase/painting/toy)",
+        "zh-Hans": "装饰（花瓶/装饰画/玩具）",
+        "qps-ploc": "[!! Decoration (vase/painting/toy) !!]"
+      }
+    },
+    {
+      "key": "shopping_list.entry.juice",
+      "context": "Scene-authored shopping list entry from Main.unity.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Juice",
+        "zh-Hans": "果汁",
+        "qps-ploc": "[!! Juice !!]"
+      }
+    },
+    {
+      "key": "shopping_list.entry.ice_cream",
+      "context": "Scene-authored shopping list entry from Main.unity.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Ice Cream",
+        "zh-Hans": "冰淇淋",
+        "qps-ploc": "[!! Ice Cream !!]"
+      }
+    },
+    {
+      "key": "shopping_list.entry.cream",
+      "context": "Scene-authored shopping list entry from Main.unity.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Butter",
+        "zh-Hans": "黄油",
+        "qps-ploc": "[!! Butter !!]"
+      }
+    },
+    {
+      "key": "shopping_list.entry.ham",
+      "context": "Scene-authored shopping list entry from Main.unity.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Ham",
+        "zh-Hans": "火腿",
+        "qps-ploc": "[!! Ham !!]"
+      }
+    },
+    {
+      "key": "item.fallback",
+      "context": "Fallback item name when no item label is available.",
+      "maxLength": 16,
+      "placeholders": [],
+      "values": {
+        "en": "Item",
+        "zh-Hans": "商品",
+        "qps-ploc": "[!! Item !!]"
+      }
+    },
+    {
+      "key": "item.unnamed",
+      "context": "Fallback shopping-list entry label when no target item or label exists.",
+      "maxLength": 24,
+      "placeholders": [],
+      "values": {
+        "en": "Unnamed Item",
+        "zh-Hans": "未命名商品",
+        "qps-ploc": "[!! Unnamed Item !!]"
+      }
+    }
+  ]
+}

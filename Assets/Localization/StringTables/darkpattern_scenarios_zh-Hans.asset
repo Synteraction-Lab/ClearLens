@@ -1,0 +1,519 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: darkpattern_scenarios_zh-Hans
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: zh-Hans
+  m_SharedData: {fileID: 11400000, guid: c4ea2b5081f8a45b5a277f8bec5a3cde, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 4363624396320407698
+  m_TableData:
+  - m_Id: 288350208
+    m_Localized: "\u4EC5\u9650\u7535\u5B50\u4F18\u60E0\u5238"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407699
+  - m_Id: 288350209
+    m_Localized: "\u9700\u8981\u4F18\u60E0\u5238"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407700
+  - m_Id: 288350210
+    m_Localized: "\u4EC5\u9650\u7535\u5B50\u4F18\u60E0\u5238\u3002"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407701
+  - m_Id: 288350211
+    m_Localized: "\u4EC5\u9650\u7535\u5B50\u4F18\u60E0\u5238\u3002"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407702
+  - m_Id: 288350212
+    m_Localized: "\u4E9A\u9A6C\u900A"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407703
+  - m_Id: 288350213
+    m_Localized: "{0}\u7EBF\u4E0A\u4EF7\u683C\uFF1A${1:0.00}"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407698
+      - rid: 4363624396320407704
+  - m_Id: 292544550
+    m_Localized: "\u4E0E\u5E97\u5185\u4EF7\u683C\u76F8\u540C\u3002"
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530429
+  - m_Id: 292544551
+    m_Localized: "\u5E97\u5185\u4EF7\u683C\u9AD8\u4E8E{0}\u7EBF\u4E0A\u4EF7\u683C\u3002"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407698
+      - rid: 4363624396320407698
+      - rid: 6403029150994530430
+  - m_Id: 292544552
+    m_Localized: "\u5E97\u5185\u4EF7\u683C\u4F4E\u4E8E{0}\u7EBF\u4E0A\u4EF7\u683C\u3002"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407698
+      - rid: 4363624396320407698
+      - rid: 6403029150994530431
+  - m_Id: 292544512
+    m_Localized: "\u6298\u6263\uFF1A{0:0}%"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407698
+      - rid: 4363624396320407705
+  - m_Id: 292544513
+    m_Localized: "\uFF08\u8282\u7701${0:0.00}\uFF09"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407698
+      - rid: 4363624396320407706
+  - m_Id: 292544514
+    m_Localized: "\u6298\u6263\u6838\u5B9E"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407707
+  - m_Id: 292544515
+    m_Localized: "\u4EC52\u4EF6\u5546\u54C1\u6298\u6263\u9AD8\u8FBE90%\u3002\u6700\u9AD8\uFF1A90%\u6298\u6263\uFF08\u7EFF\u8272\u9AD8\u4EAE\uFF09\u3002\u6700\u4F4E\uFF1A0%\u6298\u6263\uFF08\u7EA2\u8272\u9AD8\u4EAE\uFF09\u3002"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407698
+      - rid: 4363624396320407708
+  - m_Id: 292544516
+    m_Localized: "\u63D0\u793A"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407709
+  - m_Id: 292544517
+    m_Localized: "\u9650\u65F6\u4FC3\u9500\u6BCF\u5468\u90FD\u6709\uFF0C\u4E0D\u53EA\u662F\u4ECA\u5929\uFF01"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407710
+  - m_Id: 292544518
+    m_Localized: "\u5386\u53F2\u4EF7\u683C"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407711
+  - m_Id: 292544519
+    m_Localized: "30\u5929\u524D\uFF1A${price_30}\uFF08{change_30}\uFF09\n60\u5929\u524D\uFF1A${price_60}\uFF08{change_60}\uFF09\n90\u5929\u524D\uFF1A${price_90}\uFF08{change_90}\uFF09\n\u5F53\u524D\uFF1A${price_current}\uFF08{discount}\uFF09"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407712
+  - m_Id: 292544520
+    m_Localized: "\u964D\u4EF7{0:F0}%"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407698
+      - rid: 4363624396320407713
+  - m_Id: 292544521
+    m_Localized: "\u6807\u51C6\u5316\u5355\u4EF7"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407714
+  - m_Id: 292544522
+    m_Localized: "\u6BCF{2}\u514B{0}{1:0.00}"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407698
+      - rid: 4363624396320407715
+  - m_Id: 292544523
+    m_Localized: "\u63D0\u793A"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407716
+  - m_Id: 292544524
+    m_Localized: "\u5728\u7EBF\u5546\u54C1\u8BC4\u5206\uFF1A2.1 / 5.0\uFF08\u504F\u4F4E\uFF09"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407717
+  - m_Id: 292544525
+    m_Localized: "\u63D0\u793A"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407718
+  - m_Id: 292544526
+    m_Localized: "\u6BD4\u540C\u7C7B\u4EA7\u54C1\u70ED\u91CF\u9AD830%\u3002"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407719
+  - m_Id: 292544527
+    m_Localized: "\u6CE8\u610F"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407720
+  - m_Id: 292544528
+    m_Localized: "\u5305\u88C5\u5916\u89C2\u53EF\u80FD\u5927\u4E8E\u5B9E\u9645\u4EA7\u54C1\u3002\u5B9E\u9645\u5927\u5C0F\u5DF2\u7ECF\u7EA2\u8272\u9AD8\u4EAE\u663E\u793A\u3002"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407721
+  - m_Id: 292544529
+    m_Localized: "\u5E76\u4E0D\u5212\u7B97"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407722
+  - m_Id: 292544530
+    m_Localized: "\u5355\u4EF6\u4EF7\u683C\u7EA6\u4E3A{0}\uFF0C\u56E0\u6B64\u8FD9\u4E2A\u7EC4\u5408\u5E76\u4E0D\u7701\u94B1\u3002"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407698
+      - rid: 4363624396320407723
+  - m_Id: 292544531
+    m_Localized: "\u4F18\u60E0\u62C6\u89E3"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407724
+  - m_Id: 292544532
+    m_Localized: "\u4E24\u4EF6\u5408\u8BA1\uFF1A{0}{1:0.00}"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407698
+      - rid: 4363624396320407725
+  - m_Id: 292544533
+    m_Localized: "\u5B9E\u9645\u6298\u6263\uFF1A{0:0}%"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407698
+      - rid: 4363624396320407726
+  - m_Id: 292544534
+    m_Localized: "\u4E8B\u5B9E\u6838\u67E5"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407727
+  - m_Id: 292544535
+    m_Localized: "\u6839\u636E\u5728\u7EBF\u8D44\u6599\uFF0CDave\u5E76\u6CA1\u6709\u6700\u559C\u6B22\u7684\u8461\u8404\u9152\u3002"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407728
+  - m_Id: 292544536
+    m_Localized: "\u4EA4\u4E92\u6F14\u793A"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407729
+  - m_Id: 292544537
+    m_Localized: "\u5728\u6B64\u6F14\u793A\u4E2D\uFF0C\u7528\u5C04\u7EBF\u6307\u5411\u7269\u4F53\uFF0C\u7136\u540E\u5728\u4FDD\u6301\u7784\u51C6\u7684\u540C\u65F6\u8FDB\u884C\u9009\u62E9\u3002\u8FD9\u4E9B\u662F\u5176\u4ED6\u573A\u666F\u4E2D\u4F7F\u7528\u7684\u4E3B\u8981\u4EA4\u4E92\u3002"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407730
+  - m_Id: 292544538
+    m_Localized: "\u7EC3\u4E60\u60AC\u505C"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407731
+  - m_Id: 292544539
+    m_Localized: "\u5C06\u5C04\u7EBF\u6307\u5411\u8FD9\u4E2A\u7269\u4F53\u4EE5\u89E6\u53D1\u60AC\u505C\u4EA4\u4E92\u3002"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407732
+  - m_Id: 292544540
+    m_Localized: "\u60AC\u505C\u6210\u529F"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407733
+  - m_Id: 292544541
+    m_Localized: "\u8FD9\u4E0E\u5176\u4ED6\u573A\u666F\u4F7F\u7528\u7684\u5C04\u7EBF\u60AC\u505C/\u6307\u5411\u4EA4\u4E92\u76F8\u540C\u3002"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407734
+  - m_Id: 292544542
+    m_Localized: "\u7EC3\u4E60\u9009\u62E9"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407735
+  - m_Id: 292544543
+    m_Localized: "\u6307\u5411\u8FD9\u4E2A\u7269\u4F53\uFF0C\u5E76\u5728\u4FDD\u6301\u7784\u51C6\u65F6\u6267\u884C\u9009\u62E9\u3002"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407736
+  - m_Id: 292544544
+    m_Localized: "\u9009\u62E9\u6210\u529F"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407737
+  - m_Id: 292544545
+    m_Localized: "\u8FD9\u4E0E\u5176\u4ED6\u573A\u666F\u4F7F\u7528\u7684\u6307\u5411\u65F6\u9009\u62E9\u4EA4\u4E92\u76F8\u540C\u3002"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407738
+  - m_Id: 292544546
+    m_Localized: "\u6F14\u793A\u5B8C\u6210"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407739
+  - m_Id: 292544547
+    m_Localized: "\u4F60\u5DF2\u7EC3\u4E60\u4E86\u4E24\u79CD\u4E3B\u8981\u4EA4\u4E92\uFF1A\u60AC\u505C\u548C\u9009\u62E9\u3002"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407740
+  - m_Id: 292544548
+    m_Localized: "\u5BCC\u58EB\u82F9\u679C"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407741
+  - m_Id: 292544549
+    m_Localized: "3\u5929\u524D\u91C7\u81EA\u5BCC\u58EB\u519C\u573A"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407742
+  - m_Id: 8061541709504512
+    m_Localized: "\u8DEF\u5F84\u6307\u5357"
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530432
+  - m_Id: 8061541717893120
+    m_Localized: "\u84DD\u8272\u8DEF\u5F84\u4F1A\u5F15\u5BFC\u4F60\u524D\u5F80\u6700\u4FBF\u5B9C\u7684\u5546\u54C1\u3002"
+    m_Metadata:
+      m_Items:
+      - rid: 6403029150994530433
+  - m_Id: 83002503052464128
+    m_Localized: "\u4E09\u4EF6\u5408\u8BA1\uFF1A{0}{1:0.00}"
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407698
+      - rid: 1499212228729241600
+  references:
+    version: 2
+    RefIds:
+    - rid: 1499212228729241600
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Buy-two-get-one cost line. {0}=currency symbol, {1}=total
+          cost for three.
+    - rid: 4363624396320407698
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 288350213
+        - id: 292544512
+        - id: 292544513
+        - id: 292544515
+        - id: 292544520
+        - id: 292544522
+        - id: 292544530
+        - id: 292544532
+        - id: 292544533
+        - id: 292544551
+        - id: 292544552
+        - id: 83002503052464128
+    - rid: 4363624396320407699
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Footnote text shown next to a discount that requires a digital
+          coupon.
+    - rid: 4363624396320407700
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Tooltip title for the digital coupon intervention.
+    - rid: 4363624396320407701
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Tooltip body when no product-specific label is available.
+    - rid: 4363624396320407702
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Scene-authored tooltip body for the coupon intervention.
+    - rid: 4363624396320407703
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Online marketplace/source name in online price annotation
+          tooltip.
+    - rid: 4363624396320407704
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Online price line. {0}=source label, {1}=online price value.
+    - rid: 4363624396320407705
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Online discount line. {0}=discount percent, {1}=savings amount,
+          {2}=original price, {3}=online price.
+    - rid: 4363624396320407706
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Suffix appended to discount line when savings are available.
+          {0}=savings amount.
+    - rid: 4363624396320407707
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Tooltip title for true-discount audit.
+    - rid: 4363624396320407708
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Discount audit summary. {0}=matching count, {1}=total count,
+          {2}=claimed discount, {3}=best actual discount, {4}=weakest actual discount.
+    - rid: 4363624396320407709
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Fallback title for flash-sale caution tooltip.
+    - rid: 4363624396320407710
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Fallback body for flash-sale caution tooltip.
+    - rid: 4363624396320407711
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Tooltip title for price history disclosure.
+    - rid: 4363624396320407712
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Price history template. Braced tokens are replaced by code;
+          keep every token unchanged.
+    - rid: 4363624396320407713
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Discount value inside price history template. {0}=discount
+          percent.
+    - rid: 4363624396320407714
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Tooltip title for normalized unit price disclosure.
+    - rid: 4363624396320407715
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Unit price line. {0}=currency symbol, {1}=price, {2}=standard
+          grams.
+    - rid: 4363624396320407716
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Tooltip title for online rating correction.
+    - rid: 4363624396320407717
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Tooltip body for online rating correction.
+    - rid: 4363624396320407718
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Tooltip title for nutrition correction.
+    - rid: 4363624396320407719
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Tooltip body for nutrition correction.
+    - rid: 4363624396320407720
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Tooltip title for misleading packaging warning.
+    - rid: 4363624396320407721
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Tooltip body for misleading packaging warning.
+    - rid: 4363624396320407722
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Tooltip title for multi-buy price math check.
+    - rid: 4363624396320407723
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Default tooltip body for multi-buy check. {0}=average unit
+          price string.
+    - rid: 4363624396320407724
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Tooltip title for buy-one-get-one disclosure.
+    - rid: 4363624396320407725
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: BOGO cost line. {0}=currency symbol, {1}=total cost for two.
+    - rid: 4363624396320407726
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: BOGO effective discount line. {0}=effective discount percent.
+    - rid: 4363624396320407727
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Tooltip title for social proof correction.
+    - rid: 4363624396320407728
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Tooltip body for social proof correction.
+    - rid: 4363624396320407729
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Interaction tutorial intro title.
+    - rid: 4363624396320407730
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Interaction tutorial intro body.
+    - rid: 4363624396320407731
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Interaction tutorial hover instruction title.
+    - rid: 4363624396320407732
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Interaction tutorial hover instruction body.
+    - rid: 4363624396320407733
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Interaction tutorial hover success title.
+    - rid: 4363624396320407734
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Interaction tutorial hover success body.
+    - rid: 4363624396320407735
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Interaction tutorial select instruction title.
+    - rid: 4363624396320407736
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Interaction tutorial select instruction body.
+    - rid: 4363624396320407737
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Interaction tutorial select success title.
+    - rid: 4363624396320407738
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Interaction tutorial select success body.
+    - rid: 4363624396320407739
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Interaction tutorial completion title.
+    - rid: 4363624396320407740
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Interaction tutorial completion body.
+    - rid: 4363624396320407741
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Interaction tutorial sample intervention title.
+    - rid: 4363624396320407742
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Interaction tutorial sample intervention body.
+    - rid: 6403029150994530429
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Online price comparison line shown when the current in-store
+          price matches the online price.
+    - rid: 6403029150994530430
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Online price comparison line shown when the current in-store
+          price is higher than the online price. {0}=source label.
+    - rid: 6403029150994530431
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Online price comparison line shown when the current in-store
+          price is lower than the online price. {0}=source label.
+    - rid: 6403029150994530432
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Maze navigation path guide popup title.
+    - rid: 6403029150994530433
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Maze navigation path guide popup body explaining the blue
+          path.

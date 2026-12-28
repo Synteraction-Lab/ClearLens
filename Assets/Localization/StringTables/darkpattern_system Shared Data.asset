@@ -1,0 +1,152 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: darkpattern_system Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: darkpattern_system
+  m_TableCollectionNameGuidString: d00aec50415e744c49ede04cfd5326a2
+  m_Entries:
+  - m_Id: 271572992
+    m_Key: cart.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271572993
+    m_Key: cart.participant_prefix
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271572994
+    m_Key: cart.participant_pending
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271572995
+    m_Key: cart.empty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271572996
+    m_Key: cart.empty_help
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271572997
+    m_Key: cart.total_prefix
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271572998
+    m_Key: cart.quantity_short
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271572999
+    m_Key: cart.unit_at
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573000
+    m_Key: cart.visibility_controlled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573001
+    m_Key: cart.shopping_list_key_hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573002
+    m_Key: cart.shopping_cart_key_hint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573003
+    m_Key: shopping_list.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573004
+    m_Key: shopping_list.empty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573007
+    m_Key: shopping_list.entry.cheese
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573008
+    m_Key: shopping_list.entry.apple
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573009
+    m_Key: shopping_list.entry.beer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573010
+    m_Key: shopping_list.entry.detergent
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573021
+    m_Key: shopping_list.entry.cleaner
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573011
+    m_Key: shopping_list.entry.breakfast_cereal_bread
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573012
+    m_Key: shopping_list.entry.chips
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573013
+    m_Key: shopping_list.entry.wine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573014
+    m_Key: shopping_list.entry.chicken
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573015
+    m_Key: shopping_list.entry.honey
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573016
+    m_Key: shopping_list.entry.shampoo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573017
+    m_Key: shopping_list.entry.decoration_vase_painting_toy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573018
+    m_Key: shopping_list.entry.juice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573019
+    m_Key: shopping_list.entry.ice_cream
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573022
+    m_Key: shopping_list.entry.cream
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573020
+    m_Key: shopping_list.entry.ham
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573005
+    m_Key: item.fallback
+    m_Metadata:
+      m_Items: []
+  - m_Id: 271573006
+    m_Key: item.unnamed
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 4363624396320407558
+  references:
+    version: 2
+    RefIds:
+    - rid: 4363624396320407558
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1778635387153

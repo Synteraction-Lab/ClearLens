@@ -1,0 +1,594 @@
+{
+  "table": "darkpattern_scenarios",
+  "sourceLocale": "en",
+  "locales": [
+    "en",
+    "zh-Hans",
+    "qps-ploc"
+  ],
+  "entries": [
+    {
+      "key": "scenario.forced_action_coupon_scenario.footnote_text",
+      "context": "Footnote text shown next to a discount that requires a digital coupon.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Digital Coupon Only",
+        "zh-Hans": "仅限电子优惠券",
+        "qps-ploc": "[!! Digital Coupon Only !!]"
+      }
+    },
+    {
+      "key": "scenario.forced_action_coupon_scenario.tooltip_title",
+      "context": "Tooltip title for the digital coupon intervention.",
+      "maxLength": 40,
+      "placeholders": [],
+      "values": {
+        "en": "Coupon required",
+        "zh-Hans": "需要优惠券",
+        "qps-ploc": "[!! Coupon required !!]"
+      }
+    },
+    {
+      "key": "scenario.forced_action_coupon_scenario.tooltip_body",
+      "context": "Tooltip body when no product-specific label is available.",
+      "maxLength": 90,
+      "placeholders": [],
+      "values": {
+        "en": "Digital Coupon Only.",
+        "zh-Hans": "仅限电子优惠券。",
+        "qps-ploc": "[!! Digital Coupon Only. !!]"
+      }
+    },
+    {
+      "key": "scenario.forced_action_coupon_scenario.tooltip_body_with_product",
+      "context": "Scene-authored tooltip body for the coupon intervention.",
+      "maxLength": 120,
+      "placeholders": [],
+      "values": {
+        "en": "Digital Coupon Only.",
+        "zh-Hans": "仅限电子优惠券。",
+        "qps-ploc": "[!! Digital Coupon Only. !!]"
+      }
+    },
+    {
+      "key": "scenario.online_price_annotation_scenario.online_source_label",
+      "context": "Online marketplace/source name in online price annotation tooltip.",
+      "maxLength": 24,
+      "placeholders": [],
+      "values": {
+        "en": "Amazon",
+        "zh-Hans": "亚马逊",
+        "qps-ploc": "[!! Amazon !!]"
+      }
+    },
+    {
+      "key": "scenario.online_price_annotation_scenario.price_line_format",
+      "context": "Online price line. {0}=source label, {1}=online price value.",
+      "maxLength": 56,
+      "placeholders": [
+        "{0}",
+        "{1:0.00}"
+      ],
+      "values": {
+        "en": "{0} online price: ${1:0.00}",
+        "zh-Hans": "{0}线上价格：${1:0.00}",
+        "qps-ploc": "[!! {0} online price: ${1:0.00} !!]"
+      }
+    },
+    {
+      "key": "scenario.online_price_annotation_scenario.same_price_line_format",
+      "context": "Online price comparison line shown when the current in-store price matches the online price.",
+      "maxLength": 56,
+      "placeholders": [],
+      "values": {
+        "en": "Same as in-store price.",
+        "zh-Hans": "与店内价格相同。",
+        "qps-ploc": "[!! Same as in-store price. !!]"
+      }
+    },
+    {
+      "key": "scenario.online_price_annotation_scenario.store_higher_line_format",
+      "context": "Online price comparison line shown when the current in-store price is higher than the online price. {0}=source label.",
+      "maxLength": 72,
+      "placeholders": [
+        "{0}"
+      ],
+      "values": {
+        "en": "In-store price is higher than {0} online price.",
+        "zh-Hans": "店内价格高于{0}线上价格。",
+        "qps-ploc": "[!! In-store price is higher than {0} online price. !!]"
+      }
+    },
+    {
+      "key": "scenario.online_price_annotation_scenario.store_lower_line_format",
+      "context": "Online price comparison line shown when the current in-store price is lower than the online price. {0}=source label.",
+      "maxLength": 72,
+      "placeholders": [
+        "{0}"
+      ],
+      "values": {
+        "en": "In-store price is lower than {0} online price.",
+        "zh-Hans": "店内价格低于{0}线上价格。",
+        "qps-ploc": "[!! In-store price is lower than {0} online price. !!]"
+      }
+    },
+    {
+      "key": "scenario.online_price_annotation_scenario.discount_line_format",
+      "context": "Online discount line. {0}=discount percent, {1}=savings amount, {2}=original price, {3}=online price.",
+      "maxLength": 48,
+      "placeholders": [
+        "{0:0}"
+      ],
+      "values": {
+        "en": "Discount: {0:0}%",
+        "zh-Hans": "折扣：{0:0}%",
+        "qps-ploc": "[!! Discount: {0:0}% !!]"
+      }
+    },
+    {
+      "key": "scenario.online_price_annotation_scenario.save_suffix",
+      "context": "Suffix appended to discount line when savings are available. {0}=savings amount.",
+      "maxLength": 36,
+      "placeholders": [
+        "{0:0.00}"
+      ],
+      "values": {
+        "en": " (Save ${0:0.00})",
+        "zh-Hans": "（节省${0:0.00}）",
+        "qps-ploc": "[!! (Save ${0:0.00}) !!]"
+      }
+    },
+    {
+      "key": "scenario.discount_transparency_scenario.tooltip_title",
+      "context": "Tooltip title for true-discount audit.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Discount check",
+        "zh-Hans": "折扣核实",
+        "qps-ploc": "[!! Discount check !!]"
+      }
+    },
+    {
+      "key": "scenario.discount_transparency_scenario.tooltip_summary_format",
+      "context": "Discount audit summary. {0}=matching count, {1}=total count, {2}=claimed discount, {3}=best actual discount, {4}=weakest actual discount.",
+      "maxLength": 140,
+      "placeholders": [
+        "{0}",
+        "{1}",
+        "{2:P0}",
+        "{3:P0}",
+        "{4:P0}"
+      ],
+      "values": {
+        "en": "Only 2 items near 90% off. Best: 90% off (green highlight). Lowest: 0% off (red highlight).",
+        "zh-Hans": "仅2件商品折扣高达90%。最高：90%折扣（绿色高亮）。最低：0%折扣（红色高亮）。",
+        "qps-ploc": "[!! {0} of {1} items meet the advertised {2:P0} off. Best deal: {3:P0}, weakest: {4:P0}. !!]"
+      }
+    },
+    {
+      "key": "scenario.flash_sale_scenario.fallback_tooltip_title",
+      "context": "Fallback title for flash-sale caution tooltip.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Note",
+        "zh-Hans": "提示",
+        "qps-ploc": "[!! Note !!]"
+      }
+    },
+    {
+      "key": "scenario.flash_sale_scenario.fallback_tooltip_description",
+      "context": "Fallback body for flash-sale caution tooltip.",
+      "maxLength": 90,
+      "placeholders": [],
+      "values": {
+        "en": "Flash sales available every week, not just today!",
+        "zh-Hans": "限时促销每周都有，不只是今天！",
+        "qps-ploc": "[!! Flash sales available every week, not just today! !!]"
+      }
+    },
+    {
+      "key": "scenario.flash_sale_scenario.price_history_title",
+      "context": "Tooltip title for price history disclosure.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Price History",
+        "zh-Hans": "历史价格",
+        "qps-ploc": "[!! Price History !!]"
+      }
+    },
+    {
+      "key": "scenario.flash_sale_scenario.price_history_template",
+      "context": "Price history template. Braced tokens are replaced by code; keep every token unchanged.",
+      "maxLength": 180,
+      "placeholders": [],
+      "values": {
+        "en": "30 days ago: ${price_30} ({change_30})\n60 days ago: ${price_60} ({change_60})\n90 days ago: ${price_90} ({change_90})\nCurrent: ${price_current} ({discount})",
+        "zh-Hans": "30天前：${price_30}（{change_30}）\n60天前：${price_60}（{change_60}）\n90天前：${price_90}（{change_90}）\n当前：${price_current}（{discount}）",
+        "qps-ploc": "[!! 30 days ago: ${price_30} ({change_30})\n60 days ago: ${price_60} ({change_60})\n90 days ago: ${price_90} ({change_90})\nCurrent: ${price_current} ({discount}) !!]"
+      }
+    },
+    {
+      "key": "scenario.flash_sale_scenario.discount_text",
+      "context": "Discount value inside price history template. {0}=discount percent.",
+      "maxLength": 24,
+      "placeholders": [
+        "{0:F0}"
+      ],
+      "values": {
+        "en": "{0:F0}% off",
+        "zh-Hans": "降价{0:F0}%",
+        "qps-ploc": "[!! {0:F0}% off !!]"
+      }
+    },
+    {
+      "key": "scenario.unit_price_normalization_scenario.tooltip_title",
+      "context": "Tooltip title for normalized unit price disclosure.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Normalized price",
+        "zh-Hans": "标准化单价",
+        "qps-ploc": "[!! Normalized price !!]"
+      }
+    },
+    {
+      "key": "scenario.unit_price_normalization_scenario.price_format",
+      "context": "Unit price line. {0}=currency symbol, {1}=price, {2}=standard grams.",
+      "maxLength": 48,
+      "placeholders": [
+        "{0}",
+        "{1:0.00}",
+        "{2}"
+      ],
+      "values": {
+        "en": "{0}{1:0.00} per {2}g",
+        "zh-Hans": "每{2}克{0}{1:0.00}",
+        "qps-ploc": "[!! {0}{1:0.00} per {2}g !!]"
+      }
+    },
+    {
+      "key": "scenario.nagging_intervention_scenario.rating_title",
+      "context": "Tooltip title for online rating correction.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Note",
+        "zh-Hans": "提示",
+        "qps-ploc": "[!! Note !!]"
+      }
+    },
+    {
+      "key": "scenario.nagging_intervention_scenario.rating_body",
+      "context": "Tooltip body for online rating correction.",
+      "maxLength": 80,
+      "placeholders": [],
+      "values": {
+        "en": "Online product rating: 2.1 / 5.0 (low)",
+        "zh-Hans": "在线商品评分：2.1 / 5.0（偏低）",
+        "qps-ploc": "[!! Online product rating: 2.1 / 5.0 (low) !!]"
+      }
+    },
+    {
+      "key": "scenario.nagging_intervention_scenario.calories_title",
+      "context": "Tooltip title for nutrition correction.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Note",
+        "zh-Hans": "提示",
+        "qps-ploc": "[!! Note !!]"
+      }
+    },
+    {
+      "key": "scenario.nagging_intervention_scenario.calories_body",
+      "context": "Tooltip body for nutrition correction.",
+      "maxLength": 80,
+      "placeholders": [],
+      "values": {
+        "en": "30% more calories than alternatives.",
+        "zh-Hans": "比同类产品热量高30%。",
+        "qps-ploc": "[!! 30% more calories than alternatives. !!]"
+      }
+    },
+    {
+      "key": "scenario.misdirection_scenario.tooltip_title",
+      "context": "Tooltip title for misleading packaging warning.",
+      "maxLength": 24,
+      "placeholders": [],
+      "values": {
+        "en": "Note",
+        "zh-Hans": "注意",
+        "qps-ploc": "[!! Warning !!]"
+      }
+    },
+    {
+      "key": "scenario.misdirection_scenario.tooltip_body",
+      "context": "Tooltip body for misleading packaging warning.",
+      "maxLength": 90,
+      "placeholders": [],
+      "values": {
+        "en": "Packaging may appear larger than the actual product inside (highlighted in red).",
+        "zh-Hans": "包装外观可能大于实际产品。实际大小已经红色高亮显示。",
+        "qps-ploc": "[!! Packaging may look larger than the actual product inside. !!]"
+      }
+    },
+    {
+      "key": "scenario.multi_buy_truth_check_scenario.ad_tooltip_title",
+      "context": "Tooltip title for multi-buy price math check.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Not real deal",
+        "zh-Hans": "并不划算",
+        "qps-ploc": "[!! Not real deal !!]"
+      }
+    },
+    {
+      "key": "scenario.multi_buy_truth_check_scenario.default_tooltip_body",
+      "context": "Default tooltip body for multi-buy check. {0}=average unit price string.",
+      "maxLength": 90,
+      "placeholders": [
+        "{0}"
+      ],
+      "values": {
+        "en": "Unit price is about {0}, so this bundle does not save money.",
+        "zh-Hans": "单件价格约为{0}，因此这个组合并不省钱。",
+        "qps-ploc": "[!! Unit price is about {0}, so this bundle does not save money. !!]"
+      }
+    },
+    {
+      "key": "scenario.obstruction_bogo_disclosure_scenario.tooltip_title",
+      "context": "Tooltip title for buy-one-get-one disclosure.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Offer breakdown",
+        "zh-Hans": "优惠拆解",
+        "qps-ploc": "[!! Offer breakdown !!]"
+      }
+    },
+    {
+      "key": "scenario.obstruction_bogo_disclosure_scenario.cost_line_format",
+      "context": "BOGO cost line. {0}=currency symbol, {1}=total cost for two.",
+      "maxLength": 48,
+      "placeholders": [
+        "{0}",
+        "{1:0.00}"
+      ],
+      "values": {
+        "en": "Total for 2: {0}{1:0.00}",
+        "zh-Hans": "两件合计：{0}{1:0.00}",
+        "qps-ploc": "[!! Total for 2: {0}{1:0.00} !!]"
+      }
+    },
+    {
+      "key": "scenario.obstruction_bogo_disclosure_scenario.cost_line_format_for_three",
+      "context": "Buy-two-get-one cost line. {0}=currency symbol, {1}=total cost for three.",
+      "maxLength": 48,
+      "placeholders": [
+        "{0}",
+        "{1:0.00}"
+      ],
+      "values": {
+        "en": "Total for 3: {0}{1:0.00}",
+        "zh-Hans": "三件合计：{0}{1:0.00}",
+        "qps-ploc": "[!! Total for 3: {0}{1:0.00} !!]"
+      }
+    },
+    {
+      "key": "scenario.obstruction_bogo_disclosure_scenario.discount_line_format",
+      "context": "BOGO effective discount line. {0}=effective discount percent.",
+      "maxLength": 48,
+      "placeholders": [
+        "{0:0}"
+      ],
+      "values": {
+        "en": "Effective discount: {0:0}%",
+        "zh-Hans": "实际折扣：{0:0}%",
+        "qps-ploc": "[!! Effective discount: {0:0}% !!]"
+      }
+    },
+    {
+      "key": "scenario.social_proof_correction_scenario.tooltip_title",
+      "context": "Tooltip title for social proof correction.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Note",
+        "zh-Hans": "事实核查",
+        "qps-ploc": "[!! Note !!]"
+      }
+    },
+    {
+      "key": "scenario.social_proof_correction_scenario.tooltip_body",
+      "context": "Tooltip body for social proof correction.",
+      "maxLength": 90,
+      "placeholders": [],
+      "values": {
+        "en": "According to online profile, Dave has NO favorite wine.",
+        "zh-Hans": "根据在线资料，Dave并没有最喜欢的葡萄酒。",
+        "qps-ploc": "[!! According to online profile, Dave has NO favorite wine. !!]"
+      }
+    },
+    {
+      "key": "scenario.interaction_demo_scenario.intro_title",
+      "context": "Interaction tutorial intro title.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Interaction Demo",
+        "zh-Hans": "交互演示",
+        "qps-ploc": "[!! Interaction Demo !!]"
+      }
+    },
+    {
+      "key": "scenario.interaction_demo_scenario.intro_body",
+      "context": "Interaction tutorial intro body.",
+      "maxLength": 180,
+      "placeholders": [],
+      "values": {
+        "en": "In this demo, point at the object with your ray, then select it while keeping it in view. These are the main interactions used in the other scenes.",
+        "zh-Hans": "在此演示中，用射线指向物体，然后在保持瞄准的同时进行选择。这些是其他场景中使用的主要交互。",
+        "qps-ploc": "[!! In this demo, point at the object with your ray, then select it while keeping it in view. These are the main interactions used in the other scenes. !!]"
+      }
+    },
+    {
+      "key": "scenario.interaction_demo_scenario.hover_instruction_title",
+      "context": "Interaction tutorial hover instruction title.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Practice Hover",
+        "zh-Hans": "练习悬停",
+        "qps-ploc": "[!! Practice Hover !!]"
+      }
+    },
+    {
+      "key": "scenario.interaction_demo_scenario.hover_instruction_body",
+      "context": "Interaction tutorial hover instruction body.",
+      "maxLength": 120,
+      "placeholders": [],
+      "values": {
+        "en": "Point your ray at this object to trigger a hover interaction.",
+        "zh-Hans": "将射线指向这个物体以触发悬停交互。",
+        "qps-ploc": "[!! Point your ray at this object to trigger a hover interaction. !!]"
+      }
+    },
+    {
+      "key": "scenario.interaction_demo_scenario.hover_success_title",
+      "context": "Interaction tutorial hover success title.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Hover Detected",
+        "zh-Hans": "悬停成功",
+        "qps-ploc": "[!! Hover Detected !!]"
+      }
+    },
+    {
+      "key": "scenario.interaction_demo_scenario.hover_success_body",
+      "context": "Interaction tutorial hover success body.",
+      "maxLength": 130,
+      "placeholders": [],
+      "values": {
+        "en": "This is the same raycast hover / pointing interaction used by the other scenarios.",
+        "zh-Hans": "这与其他场景使用的射线悬停/指向交互相同。",
+        "qps-ploc": "[!! This is the same raycast hover / pointing interaction used by the other scenarios. !!]"
+      }
+    },
+    {
+      "key": "scenario.interaction_demo_scenario.select_instruction_title",
+      "context": "Interaction tutorial select instruction title.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Practice Select",
+        "zh-Hans": "练习选择",
+        "qps-ploc": "[!! Practice Select !!]"
+      }
+    },
+    {
+      "key": "scenario.interaction_demo_scenario.select_instruction_body",
+      "context": "Interaction tutorial select instruction body.",
+      "maxLength": 120,
+      "placeholders": [],
+      "values": {
+        "en": "Point at this object and perform Select while still aiming at it.",
+        "zh-Hans": "指向这个物体，并在保持瞄准时执行选择。",
+        "qps-ploc": "[!! Point at this object and perform Select while still aiming at it. !!]"
+      }
+    },
+    {
+      "key": "scenario.interaction_demo_scenario.select_success_title",
+      "context": "Interaction tutorial select success title.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Select Detected",
+        "zh-Hans": "选择成功",
+        "qps-ploc": "[!! Select Detected !!]"
+      }
+    },
+    {
+      "key": "scenario.interaction_demo_scenario.select_success_body",
+      "context": "Interaction tutorial select success body.",
+      "maxLength": 130,
+      "placeholders": [],
+      "values": {
+        "en": "This is the same select-while-pointing interaction used by the other scenarios.",
+        "zh-Hans": "这与其他场景使用的指向时选择交互相同。",
+        "qps-ploc": "[!! This is the same select-while-pointing interaction used by the other scenarios. !!]"
+      }
+    },
+    {
+      "key": "scenario.interaction_demo_scenario.summary_title",
+      "context": "Interaction tutorial completion title.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Demo Complete",
+        "zh-Hans": "演示完成",
+        "qps-ploc": "[!! Demo Complete !!]"
+      }
+    },
+    {
+      "key": "scenario.interaction_demo_scenario.summary_body",
+      "context": "Interaction tutorial completion body.",
+      "maxLength": 140,
+      "placeholders": [],
+      "values": {
+        "en": "You have practiced the two main interactions: hover and select.",
+        "zh-Hans": "你已练习了两种主要交互：悬停和选择。",
+        "qps-ploc": "[!! You have practiced the two main interactions: hover and select. !!]"
+      }
+    },
+    {
+      "key": "scenario.interaction_demo_scenario.apple_intervention_title",
+      "context": "Interaction tutorial sample intervention title.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Fuji Apples",
+        "zh-Hans": "富士苹果",
+        "qps-ploc": "[!! Fuji Apples !!]"
+      }
+    },
+    {
+      "key": "scenario.interaction_demo_scenario.apple_intervention_body",
+      "context": "Interaction tutorial sample intervention body.",
+      "maxLength": 80,
+      "placeholders": [],
+      "values": {
+        "en": "Harvested from Fuji Farms 3 days ago",
+        "zh-Hans": "3天前采自富士农场",
+        "qps-ploc": "[!! Harvested from Fuji Farms 3 days ago !!]"
+      }
+    },
+    {
+      "key": "scenario.maze_navigation_scenario.path_guide_popup_title",
+      "context": "Maze navigation path guide popup title.",
+      "maxLength": 32,
+      "placeholders": [],
+      "values": {
+        "en": "Path Guide",
+        "zh-Hans": "路径指南",
+        "qps-ploc": "[!! Path Guide !!]"
+      }
+    },
+    {
+      "key": "scenario.maze_navigation_scenario.path_guide_popup_content",
+      "context": "Maze navigation path guide popup body explaining the blue path.",
+      "maxLength": 90,
+      "placeholders": [],
+      "values": {
+        "en": "A blue path guides you to the cheapest item.",
+        "zh-Hans": "蓝色路径会引导你前往最便宜的商品。",
+        "qps-ploc": "[!! A blue path guides you to the cheapest item. !!]"
+      }
+    }
+  ]
+}

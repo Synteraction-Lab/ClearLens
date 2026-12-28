@@ -1,0 +1,528 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: darkpattern_items_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 7c991676ff2704986b6698c2fef9e72b, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 472899584
+    m_Localized: Apple
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407574
+  - m_Id: 481288192
+    m_Localized: Beer
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407575
+  - m_Id: 485482496
+    m_Localized: Beer
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407576
+  - m_Id: 485482497
+    m_Localized: Beer
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407577
+  - m_Id: 485482498
+    m_Localized: Bread
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407578
+  - m_Id: 485482499
+    m_Localized: Bread
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407579
+  - m_Id: 485482500
+    m_Localized: Bread
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407580
+  - m_Id: 485482501
+    m_Localized: Cereal
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407581
+  - m_Id: 485482502
+    m_Localized: Cereal
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407582
+  - m_Id: 485482503
+    m_Localized: Cereal
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407583
+  - m_Id: 485482504
+    m_Localized: Cheese
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407584
+  - m_Id: 485482505
+    m_Localized: Chicken
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407585
+  - m_Id: 485482506
+    m_Localized: Chicken
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407586
+  - m_Id: 485482507
+    m_Localized: Chips
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407587
+  - m_Id: 485482508
+    m_Localized: Chips
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407588
+  - m_Id: 485482509
+    m_Localized: Chips
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407589
+  - m_Id: 485482543
+    m_Localized: Glass Cleaner
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407623
+  - m_Id: 485482544
+    m_Localized: Glass Cleaner
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407624
+  - m_Id: 485482541
+    m_Localized: Butter
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407621
+  - m_Id: 485482542
+    m_Localized: Butter
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407622
+  - m_Id: 485482510
+    m_Localized: Toy House
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407590
+  - m_Id: 485482511
+    m_Localized: Detergent
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407591
+  - m_Id: 485482512
+    m_Localized: Detergent
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407592
+  - m_Id: 485482513
+    m_Localized: Detergent
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407593
+  - m_Id: 485482514
+    m_Localized: Ham
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407594
+  - m_Id: 485482515
+    m_Localized: Ham
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407595
+  - m_Id: 485482516
+    m_Localized: Ham
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407596
+  - m_Id: 485482517
+    m_Localized: Honey
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407597
+  - m_Id: 485482518
+    m_Localized: Honey
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407598
+  - m_Id: 485482519
+    m_Localized: IceCream
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407599
+  - m_Id: 485482520
+    m_Localized: IceCream
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407600
+  - m_Id: 485482521
+    m_Localized: Juice
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407601
+  - m_Id: 485482522
+    m_Localized: Juice
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407602
+  - m_Id: 485482523
+    m_Localized: Juice
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407603
+  - m_Id: 485482524
+    m_Localized: Milk
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407604
+  - m_Id: 485482525
+    m_Localized: Paintings
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407605
+  - m_Id: 485482526
+    m_Localized: Shampoo
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407606
+  - m_Id: 485482527
+    m_Localized: Shampoo
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407607
+  - m_Id: 485482528
+    m_Localized: Toy Car
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407608
+  - m_Id: 485482529
+    m_Localized: Vase
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407609
+  - m_Id: 485482530
+    m_Localized: Vase
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407610
+  - m_Id: 485482531
+    m_Localized: Vase
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407611
+  - m_Id: 485482532
+    m_Localized: Vase
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407612
+  - m_Id: 485482533
+    m_Localized: Vase
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407613
+  - m_Id: 485482534
+    m_Localized: Vase
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407614
+  - m_Id: 485482535
+    m_Localized: Vase
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407615
+  - m_Id: 485482536
+    m_Localized: Vase
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407616
+  - m_Id: 485482537
+    m_Localized: Vase
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407617
+  - m_Id: 485482538
+    m_Localized: Wine
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407618
+  - m_Id: 485482539
+    m_Localized: Wine
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407619
+  - m_Id: 485482540
+    m_Localized: Wine
+    m_Metadata:
+      m_Items:
+      - rid: 4363624396320407620
+  references:
+    version: 2
+    RefIds:
+    - rid: 4363624396320407574
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Product name shown on price tags, cart, and shopping list.
+    - rid: 4363624396320407575
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Fallback product name for Beer items. Do not include #1/#2
+          suffix.
+    - rid: 4363624396320407576
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407577
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407578
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Fallback product name for bread items. Do not include #1/#2
+          suffix.
+    - rid: 4363624396320407579
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Localized product base name keyed by productId. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407580
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Localized product base name keyed by productId. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407581
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Fallback product name for cereal items. Do not include #1/#2
+          suffix.
+    - rid: 4363624396320407582
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Localized product base name keyed by productId. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407583
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Localized product base name keyed by productId. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407584
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Product name shown on price tags, cart, and shopping list.
+    - rid: 4363624396320407585
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407586
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407587
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Fallback product name for chips items.
+    - rid: 4363624396320407588
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407589
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407590
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Localized product base name keyed by productId. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407591
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Fallback product name for detergent items. Do not include
+          #1/#2 suffix.
+    - rid: 4363624396320407592
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Localized product base name keyed by productId. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407593
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Localized product base name keyed by productId. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407594
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Fallback product name for ham items. Do not include #1/#2
+          suffix.
+    - rid: 4363624396320407595
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Localized product base name keyed by productId. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407596
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Localized product base name keyed by productId. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407597
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407598
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407599
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407600
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407601
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Fallback product name for juice items. Do not include #1/#2
+          suffix.
+    - rid: 4363624396320407602
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Localized product base name keyed by productId. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407603
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Localized product base name keyed by productId. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407604
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Product name shown on price tags, cart, and shopping list.
+    - rid: 4363624396320407605
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Localized product base name keyed by productId. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407606
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407607
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407608
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Localized product base name keyed by productId. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407609
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Fallback product name for vase items.
+    - rid: 4363624396320407610
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407611
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407612
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407613
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407614
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407615
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407616
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407617
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407618
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Fallback product name for wine items. Do not include #1/#2
+          suffix.
+    - rid: 4363624396320407619
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407620
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407621
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407622
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Canonical product base name from Main.unity Item. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407623
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Localized product base name keyed by productId. Do not include
+          generated #1/#2 suffix.
+    - rid: 4363624396320407624
+      type: {class: Comment, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_CommentText: Localized product base name keyed by productId. Do not include
+          generated #1/#2 suffix.
